@@ -473,3 +473,10 @@ PASS  cleaned has the same number of commits as main (you reworded, not dropped)
 
 ALL CHECKS PASSED (25/25)
 ```
+
+```console
+$ ./teardown.sh
+./verify-teardown.sh
+Lab environment removed.
+PASS  sandbox/ is gone
+```
